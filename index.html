@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Human Capital Exchange</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Human Capital Exchange</h1>
+        <p>AI-Powered Employee Skill Matching System</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Find Hidden Talent in Your Organization</h2>
+            <p>Discover employee skills and match the right people
+            with the right projects.</p>
+            <textarea id="projectDescription"
+    placeholder="Describe your project requirements..."
+    rows="4"></textarea>
+            <button onclick="startMatching()">
+                Start Skill Matching
+            </button>
+        </section>
+
+        <section class="dashboard">
+            <section class="dashboard">
+
+    <div class="card">
+        <h3>60</h3>
+        <p>Total Employees</p>
+    </div>
+
+    <div class="card">
+        <h3 id="totalRoles">4</h3>
+        <p>Required Roles</p>
+    </div>
+
+    <div class="card">
+        <h3 id="filledRoles">0</h3>
+        <p>Internally Matched</p>
+    </div>
+
+    <div class="card">
+        <h3 id="hiringRoles">0</h3>
+        <p>External Hiring</p>
+    </div>
+
+</section>
+        </section>
+        <section class="results">
+    <div class="role-comparison">
+    <h2>Role-wise Employee Comparison</h2>
+
+    <select id="roleSelect">
+        <option value="">Select a Role</option>
+    </select>
+
+    <button onclick="compareRoleEmployees()">
+        Compare Employees
+    </button>
+
+    <div id="roleComparisonResults"></div>
+</div>
+    <h2>Employee Matching Results</h2>
+     <div class="search-box">
+    <input
+        type="text"
+        id="employeeSearch"
+        placeholder="Search employees by name or skill..."
+    >
+    <button onclick="searchEmployees()">Search</button>
+    <button onclick="clearEmployeeSearch()">Clear Search</button>
+</div>   
+    <div id="employeeResults">
+        <p>Click Start Skill Matching to find employees.</p>
+    </div>
+
+    <div id="gapAnalysis"></div>
+</section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
